@@ -1,2 +1,2 @@
-git add .
-git commit -m "ComplianceBot: rules, extractor, checker, Streamlit app"
+streamlit
+pypdf
