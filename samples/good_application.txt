@@ -1,0 +1,20 @@
+SAMPLE APPLICATION (FAKE, FOR TESTING ONLY)
+Application for Establishment of a New Technical Institution
+
+Institution name: Sunrise Institute of Technology
+Promoter: Sunrise Education Trust
+Programme proposed: Engineering and Technology
+
+Digital Signature Certificate (DSC) used on all documents: Yes
+Affidavit 2 submitted: Yes
+Affidavit 2 sworn before: Public Notary
+Affidavit 2 stamp paper value: Rs. 100 (e-stamp paper)
+Copy of application submitted to State Government and affiliating University, official seal receipt obtained: Yes
+Annexure-1 documents uploaded, digitally signed by Secretary of the Trust: Yes
+
+Land ownership: Land held in the name of Sunrise Education Trust, clear title, lawful possession since 2024
+Building plan: Prepared by registered Architect, approved by the Competent Authority
+Principal/Director designated: Yes, qualifications as per AICTE norms
+
+Fund position: Rs. 110 lakhs in FDR with a Nationalized Bank
+Faculty and principal details uploaded on AICTE portal: Yes

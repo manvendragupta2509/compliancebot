@@ -1,0 +1,89 @@
+[
+  {
+    "id": "R1",
+    "description": "All documents submitted with the application must be digitally signed using a DSC",
+    "field": "digital_signature_present",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.4.3"
+  },
+  {
+    "id": "R2",
+    "description": "Affidavit 2 must be submitted, sworn before a First Class Judicial Magistrate, Public Notary or Oath Commissioner",
+    "field": "affidavit_2_present",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.4.4"
+  },
+  {
+    "id": "R3",
+    "description": "Affidavit 2 must be on Rs.100 non-judicial stamp paper or e-stamp paper",
+    "field": "affidavit_stamp_paper_value",
+    "check": "must_equal",
+    "value": 100,
+    "source": "PDF p.20, clause 1.4.4"
+  },
+  {
+    "id": "R4",
+    "description": "A copy of the application must be submitted to the State Government/UT and affiliating University/Board, with a receipt bearing the official seal",
+    "field": "copy_submitted_to_state_and_university_receipt",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.4.5"
+  },
+  {
+    "id": "R5",
+    "description": "One set of documents as per Annexure-1 must be uploaded, digitally signed by the Chairman/Secretary of the Trust/Society/Company",
+    "field": "annexure_1_documents_uploaded_signed",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.4.6"
+  },
+  {
+    "id": "R6",
+    "description": "The promoter must have the required land and built-up area, in lawful possession with clear title, on or before the application date",
+    "field": "land_clear_title_in_promoter_name",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.5.1(a)"
+  },
+  {
+    "id": "R7",
+    "description": "Building plan must be prepared by a registered Architect or Licensed Surveyor and approved by the Competent Authority",
+    "field": "building_plan_approved",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.5.1(c)"
+  },
+  {
+    "id": "R8",
+    "description": "The head of the institution must be designated Principal/Director with qualifications as per AICTE norms",
+    "field": "principal_or_director_designated",
+    "check": "must_be_true",
+    "source": "PDF p.20, clause 1.5.1(d)"
+  },
+  {
+    "id": "R9",
+    "description": "Minimum funds as proof of operational expenses, held as FDRs/bank accounts. Engineering and Technology: 100 lakh. Planning, Applied Arts and Crafts, Design, Hotel Management and Catering Technology, Computer Applications, Management: 50 lakh each",
+    "field": "fund_position_lakhs",
+    "check": "min_value_by_programme",
+    "values": {
+      "Engineering and Technology": 100,
+      "Planning": 50,
+      "Applied Arts and Crafts": 50,
+      "Design": 50,
+      "Hotel Management and Catering Technology": 50,
+      "Computer Applications": 50,
+      "Management": 50
+    },
+    "source": "PDF p.21, clause 1.5.3, Table 1.2"
+  },
+  {
+    "id": "R10",
+    "description": "A non-government institution's name must not abbreviate to IIM/IIT/IISc/NIT/IISER/IIIT/IIEST/AICTE/UGC/MoE/GoI, and must not use the words Government, India, Indian, National, All India, All India Council or Commission",
+    "field": "institution_name",
+    "check": "must_not_contain_words",
+    "source": "PDF p.21, clause 1.5.4"
+  },
+  {
+    "id": "R11",
+    "description": "Information on appointed Faculty/Principal/Director must be uploaded in the prescribed format on the AICTE web portal",
+    "field": "faculty_info_uploaded",
+    "check": "must_be_true",
+    "source": "PDF p.21, clause 1.6(c)"
+  }
+]
